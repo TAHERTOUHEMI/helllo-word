@@ -9,12 +9,7 @@
     />
     <meta name="theme-color" content="#f7f7f1" />
     <title>Greenfield Agriculture — Grow forward</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%2324533d'/%3E%3Cpath d='M24 8C15 8 8 12 8 18c0 4 3 7 7 7 6 0 9-7 9-17Z' fill='%23d7ed7b'/%3E%3C/svg%3E" />
     <link rel="stylesheet" href="styles.css" />
     <script src="script.js" defer></script>
   </head>
@@ -169,31 +164,49 @@
       </section>
 
       <section class="about section-wrap" id="about">
-        <div class="about-inner">
+        <div class="about-inner" id="contact">
           <div class="about-copy">
             <p class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> From our fields to yours</p>
             <h2>Let’s make your<br /><em>next season</em> count.</h2>
             <p>
-              Whether you’re refining your plans or ready for a new direction,
-              Greenfield Agriculture is here to help you take the next step.
+              Tell us a little about your farm or the support you’re looking for.
+              We’ll use your details to prepare a personal reply.
             </p>
-            <a class="button button-light" href="mailto:hello@greenfieldagriculture.com?subject=Let%E2%80%99s%20talk%20about%20my%20farm">
-              Start a conversation <span aria-hidden="true">↗</span>
-            </a>
           </div>
-          <div class="about-mark" aria-hidden="true">
-            <span class="mark-circle"></span>
-            <span class="mark-leaf mark-leaf-one"></span>
-            <span class="mark-leaf mark-leaf-two"></span>
-            <span class="mark-stem"></span>
-            <span class="mark-sun"></span>
-            <span class="mark-caption">GROW<br />FORWARD</span>
-          </div>
+          <form class="contact-form" id="contact-form">
+            <div class="form-row">
+              <label>
+                <span>Name</span>
+                <input type="text" name="name" autocomplete="name" placeholder="Your name" required />
+              </label>
+              <label>
+                <span>Email</span>
+                <input type="email" name="email" autocomplete="email" placeholder="you@company.com" required />
+              </label>
+            </div>
+            <label>
+              <span>How can we help?</span>
+              <select name="service" aria-label="Choose a service">
+                <option value="Farm planning">Farm planning</option>
+                <option value="Crop & soil care">Crop &amp; soil care</option>
+                <option value="Growth strategy">Growth strategy</option>
+                <option value="Something else">Something else</option>
+              </select>
+            </label>
+            <label>
+              <span>Message</span>
+              <textarea name="message" rows="3" placeholder="A few details about your goals..." required></textarea>
+            </label>
+            <button class="button button-light" type="submit">
+              Send inquiry <span aria-hidden="true">↗</span>
+            </button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
         </div>
       </section>
     </main>
 
-    <footer class="site-footer section-wrap" id="contact">
+    <footer class="site-footer section-wrap">
       <a class="brand" href="#home" aria-label="Greenfield Agriculture home">
         <span class="brand-mark" aria-hidden="true">
           <svg viewBox="0 0 32 32" fill="none"><path d="M25.5 5.5C15 5.5 7 9.6 7 17.2c0 4.7 3.5 7.8 8.1 7.8 7.3 0 10.4-8.6 10.4-19.5Z" fill="currentColor" /><path d="M5 26c4.5-6.3 9.6-10.2 16.8-13.2" stroke="#F7F7F1" stroke-width="2" stroke-linecap="round" /></svg>
